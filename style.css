@@ -1,0 +1,100 @@
+/* Reset & Base */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #eef3f8;
+  color: #333;
+}
+ 
+header {
+  background: #2d6cdf;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+ 
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+ 
+header p {
+  margin: 5px 0 0;
+}
+ 
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+ 
+.app-container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  width: 380px;
+  text-align: center;
+}
+ 
+h2 {
+  margin-bottom: 20px;
+  color: #444;
+}
+ 
+.loan-options {
+  margin: 15px 0;
+  text-align: left;
+}
+ 
+.loan-options label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555;
+}
+ 
+select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+ 
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2d6cdf;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+ 
+button:hover {
+  background: #1b4fab;
+}
+ 
+.result-box {
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f7f9fc;
+  font-weight: bold;
+  color: #444;
+  min-height: 40px;
+}
+ 
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #f4f4f4;
+  font-size: 14px;
+  color: #666;
+}
